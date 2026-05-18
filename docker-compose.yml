@@ -1,0 +1,14 @@
+services:
+  traffic-gen:
+    build: .
+    volumes:
+      - ./proxies_cache.json:/app/proxies_cache.json
+    command:
+      - --proxy-target=socks5://user:pass@1.2.3.4:1080
+      - --target=https://www.google.com
+      - --count=20
+      - --requests=3
+      - --parallel=4
+      - --jitter-min=0.2
+      - --jitter-max=5.0
+      - --interval=10

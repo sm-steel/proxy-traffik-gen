@@ -1,0 +1,63 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+*.egg
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+*.db
+*.sqlite
+
+# Pytest cache
+.pytest_cache/
+# mypy
+.mypy_cache/
+# pytype
+.pytype/
+# profiling data
+.prof
+*.prof
+
+# Virtual environment
+venv/
+.env
+.env/
+ENV/
+env/
+.venv/
+.virtualenv/
+
+# VS Code
+.vscode/
+# PyCharm
+.idea/
+# macOS
+.DS_Store
+
+# Proxy cache file
+proxies_cache.json
+
+# Logs
+*.log
